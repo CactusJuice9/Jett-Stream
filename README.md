@@ -8,9 +8,28 @@ A tool to help connect your Hot Octopuss Jett to the OSR/TCode ecosphere, and (w
 This device utilizes T- Code…
 Created by [Tempest For the OSR-2, SR-6, and other DIY toys](https://patreon.com/tempestvr)
 
-The specific Firmware I will be using in this guide is [Khrull’s TCodeESP32 Firmware](https://www.patreon.com/Khrull)
+The guide works with the Jett-Stream firmware (see below) or [Khrull’s TCodeESP32 Firmware](https://www.patreon.com/Khrull)
 
 Heavy inspiration (Pretty much a complete copy lol) of TidyPrints’ PD Tigger created for his SR6 Tray + Holder is used. [Find them here (TidyPrints Patreon)](https://www.patreon.com/TidyPrints)
+
+# <ins>Jett-Stream firmware</ins>
+
+The Jett-Stream has its own ESP32 firmware (in [Firmware/](Firmware/README.md)) that lets **two worlds control it at the same time**:
+
+* **Lovense Remote app** over Bluetooth: the Jett-Stream shows up as a Lovense **Edge** (two motors, controlled separately) or **Diamo** (one control for both motors). App control, patterns and Lovense long-distance control all work.
+* **TCode / MultiFunPlayer** over WiFi (`ws://tcode.local/ws` or UDP port 8000) or USB, at the same addresses TCodeESP32 uses, so existing MultiFunPlayer setups keep working.
+
+Whichever sends the latest command drives the motors, so there's nothing to switch or reboot. A setting, or an optional hardware switch, can lock out one side.
+
+A small web page at **http://tcode.local** shows what is happening and has every setting:
+
+* **Lovense tab:** pick the toy, see live motor output, test the motors, and tune the feel per motor: a power range slider (skips the dead zone where the Jett's motors don't spin), scale and offset.
+* **TCode tab:** connection addresses and live output. TCode is passed through raw, so range, scale and offset are set in MultiFunPlayer.
+* **System tab:** WiFi, pins, source lock, and firmware updates straight from the browser.
+
+<img src="Images/firmware-lovense.png" width="49%" alt="Jett-Stream web page, Lovense tab"> <img src="Images/firmware-tcode.png" width="49%" alt="Jett-Stream web page, TCode tab">
+
+Prefer Khrull's TCodeESP32? That still works too; see step 12.
 
 # <ins>What you will need…</ins>
 

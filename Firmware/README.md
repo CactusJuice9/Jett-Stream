@@ -13,6 +13,8 @@ Whichever sends the latest command controls the motors. No switching, rebooting 
 
 A small web page at **http://tcode.local** shows live status and has every setting.
 
+<img src="../Images/firmware-lovense.png" width="49%" alt="Lovense tab"> <img src="../Images/firmware-tcode.png" width="49%" alt="TCode tab">
+
 > [!NOTE]
 > This replaces Khrull's TCodeESP32 on the Jett-Stream. TCodeESP32 can't keep its web page while
 > Bluetooth is on (on a classic ESP32), and a vibrator only needs a small part of what it does.
