@@ -1,0 +1,5 @@
+Firmware/build/
+Firmware/logs/
+*.bin
+__pycache__/
+{sketch_path}/
