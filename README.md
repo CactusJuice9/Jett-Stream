@@ -161,3 +161,7 @@ Also check out Vibhub for a similar open source tool in a much cleaner form fact
 
 
 -CactusJuice
+
+## License
+
+MIT, see [LICENSE](LICENSE). Covers the firmware, build guide and print files.

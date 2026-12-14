@@ -6,7 +6,7 @@
 //    * TCode (MultiFunPlayer)  - over WiFi (ws://tcode.local/ws, UDP tcode.local:8000) or USB serial
 //  The most recent command wins; a setting or optional switch can lock out one side.
 //
-//  Author: CactusJuice. See Firmware/README.md.
+//  Author: CactusJuice. License: MIT (see LICENSE). See Firmware/README.md.
 // =====================================================================
 #include <NimBLEDevice.h>
 #include <esp_partition.h>
