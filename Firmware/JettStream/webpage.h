@@ -1,12 +1,10 @@
 #pragma once
 // The whole web interface: one small page that talks to the /api/* endpoints in net.cpp.
 // JETT_ICON is used both as the browser tab icon and as the logo.
-#define JETT_ICON "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 32'>" \
-  "<g fill='%237cc4ec'><path d='M3 14.5H22c3.6 0 5.8.7 6.6 1.5-.8.8-3 1.5-6.6 1.5H3z'/>" \
-  "<path d='M11 14.5h6.5L12.6 5H9.8zM11 17.5h6.5L12.6 27H9.8zM3 14.5h3L4.2 9.5H2.6zM3 17.5h3l-1.8 5H2.6z'/></g>" \
-  "<g fill='none' stroke='%23f2a65a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'>" \
-  "<path d='M31.2 10q2.4 1.5 0 3t0 3t0 3t0 3'/>" \
-  "<path d='M36 7q2.4 1.5 0 3t0 3t0 3t0 3t0 3t0 3'/></g></svg>"
+#define JETT_ICON "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'>" \
+  "<path fill='%23577180' d='M32 3L6 47l19-3.5 7 3.5z'/>" \
+  "<path fill='%232f3d44' d='M32 3l26 44-19-3.5-7 3.5z'/>" \
+  "<path fill='%23fff' d='M19.5 48.5L28 47v3c0 5-2.5 9-4.3 12-2.2-3-4.2-7-4.2-11zM44.5 48.5L36 47v3c0 5 2.5 9 4.3 12 2.2-3 4.2-7 4.2-11z'/></svg>"
 
 static const char WEB_PAGE[] PROGMEM = R"HTML(<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
